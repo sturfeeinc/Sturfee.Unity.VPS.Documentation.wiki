@@ -1,4 +1,4 @@
-_class in Sturfee.Unity.XR.Core.Features_
+_class in SturfeeVPS.Core_
 
 ## Description
 Provides some methods to check the Sturfee subscription details
