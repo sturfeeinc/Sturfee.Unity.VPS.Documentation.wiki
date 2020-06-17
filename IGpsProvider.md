@@ -1,4 +1,4 @@
-_interface in Sturfee.Unity.XR.Core.Providers.Interfaces and implements interface `IProviderState`_
+_interface in SturfeeVPS.Core and implements interface `IProvider`_
 
 ## Description
 Interface that needs to be followed while creating a GPS Provider
@@ -7,6 +7,5 @@ Interface that needs to be followed while creating a GPS Provider
 
 Method | Description | Returns 
 ------------ | ------------- | ----------
-GetGPSPosition | Gets the current GPS position of device | `GpsPosition`
-GetLastKnownGpsPosition | Gets the last known gps position from cache, if available. | `GpsPosition`
+GetCurrentLocation | Gets the current Geo-spatial Location | `GeoLocation`
 
