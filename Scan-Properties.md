@@ -1,4 +1,4 @@
-_class in Sturfee.Unity.XR.Core.Constants_
+_class in SturfeeVPS.Core_
 
 ## Description
 Properties set by SDK that needs to be followed while making any localization request
