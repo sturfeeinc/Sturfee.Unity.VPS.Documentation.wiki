@@ -1,4 +1,4 @@
-_class in Sturfee.Unity.XR.Core.Events_
+_class in SturfeeVPS.Core_
 
 ## Description
 Singleton managing the events for XR session
@@ -13,12 +13,11 @@ Instance | Gets the current instance object of `SturfeeEventManager`
 
 Event | Description | Returns
 ------------|-------------------|---------
+OnSessionInitializing | Fires when XR Session has started initializing | `void`
 OnSessionReady | Fires when Sturfee XR Session is initialized and ready. |  `void`
 OnSessionFailed | Fires when Sturfee XR Session initialization fails.  | `string` error 
 OnLocalizationSuccessful | Fires after the localization request completes successfully. | `void`
 OnLocalizationLoading | Fires when localization request is made. | `void`
+OnFrameCaptured | Fires after every frame capture during localization. Returns the frame number that was captured | `int`
 OnLocalizationFail  | Fires when Localization request fails | `ErrorType` errorType, `string` error
-OnDetectSurfacePointComplete | Fires after server-side raycasting finishes with a target. | `GpsPosition` gpsPosition, `Vector3` normal
-OnDetectSurfacePointLoading | Fires after server-side raycasting request is made. | `void`
-OnDetectSurfacePointFailed | Fires when an error occurs in the server-side raycasting process. | `void`
-OnLocalizationRequestAdd | Fires when a request is captured during localization scan | `int` requestNum, `int` requestLength 
+
