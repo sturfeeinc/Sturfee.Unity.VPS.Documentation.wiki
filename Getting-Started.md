@@ -6,7 +6,7 @@
 - Unity Android Module (**even if you are not building to Android**)
 - Unity iOS Module (**even if you are not building to iOS**)
 
-   ![alt text](https://s3-us-west-1.amazonaws.com/sturfee-public-share/Documentation/Images/GettingStarted/unity-sdk_prereq_4.png "Android and iOS Modules")
+   ![alt text](https://sturfee-public-share.s3-us-west-1.amazonaws.com/Documentation/Unity+2.0/Modules.png "Android and iOS Modules")
 
 ## Unity SDK Setup
 
