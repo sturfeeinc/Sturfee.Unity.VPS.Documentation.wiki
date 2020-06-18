@@ -9,8 +9,8 @@ Method | Description
 ------------ | -------------
 [PerformLocalization](#PerformLocalization) | Performs Localization by capturing multiple frames. 
 [PerformRelocalization](#PerformRelocalization) | Performs localization by capturing only one frame. <br> **Note** : This can be called _only_ after session is localized
-[GetXRCameraOrientation](#GetXRCameraOrientation) | Gets current XR Camera orientation in World coordinate system
-[GetXRCameraLocation](#GetXRCameraLocation) | Gets XR Camera's location in Geo-spatial coordinate system(Lat, Lon, Alt)
+[GetXRCameraOrientation](#GetXRCameraOrientation) | Gets XR Camera's current orientation in World coordinate system
+[GetXRCameraLocation](#GetXRCameraLocation) | Gets XR Camera's current location in Geo-spatial coordinate system(Lat, Lon, Alt)
 [GetOrientationOffset](#GetOrientationOffset) | Gets offset orientation that can be applied to orientation read from sensor (PoseProvider).The resulting orientation is equivalent to [GetXRCameraOrientation](GetXRCameraOrientation)
 [GetLocationOffset](#GetLocationOffset) | Gets offset position that can be added to local position read from sensor (PoseProvider).The resulting position is equivalent to [GetXRCameraLocation](GetXRCameraLocation), but converted into local space
 
@@ -37,11 +37,11 @@ Performs Localization by capturing multiple frames/pictures. After calling this 
 ---
 ### PerformRelocalization()
 
-`PerformLocalization()`
+`PerformRelocalization()`
 
 #### Description
-erforms localization by capturing only one frame. 
-Note : This can be called _only_ after session is localized
+Performs localization by capturing only one frame. 
+**Note** : This can be called _only_ after session is localized
 <br>
 
 ---
@@ -50,7 +50,7 @@ Note : This can be called _only_ after session is localized
 `GetXRCameraOrientation()`
 
 #### Description
-Gets current XR Camera orientation in World coordinate system
+Get XR Camera's current orientation in World coordinate system
 
 <br>
 
@@ -60,7 +60,7 @@ Gets current XR Camera orientation in World coordinate system
 `GetXRCameraLocation()`
 
 #### Description
-Gets XR Camera's location in Geo-spatial coordinate system(Lat, Lon, Alt)
+Gets XR Camera's current location in Geo-spatial coordinate system(Lat, Lon, Alt)
 
 <br>
 
