@@ -7,7 +7,8 @@ Current active session and main entry point to this SDK. This session object is 
 
 Method | Description
 ------------ | -------------
-[PerformLocalization](#PerformLocalization) | Performs Localization by capturing multiple frames
+[PerformLocalization](#PerformLocalization) | Performs Localization by capturing multiple frames. 
+[PerformRelocalization](#PerformRelocalization) | Performs localization by capturing only one frame. <br> **Note** : This can be called _only_ after session is localized
 [GetXRCameraOrientation](#GetXRCameraOrientation) | Gets current XR Camera orientation in World coordinate system
 [GetXRCameraLocation](#GetXRCameraLocation) | Gets XR Camera's location in Geo-spatial coordinate system(Lat, Lon, Alt)
 [GetOrientationOffset](#GetOrientationOffset) | Gets offset orientation that can be applied to orientation read from sensor (PoseProvider).The resulting orientation is equivalent to [GetXRCameraOrientation](GetXRCameraOrientation)
@@ -31,6 +32,16 @@ Property Name | Description
 
 #### Description
 Performs Localization by capturing multiple frames/pictures. After calling this function, SDK will asynchrously capture [ScanProperties.TargetCount()](Scan-Properties) pictures at an yaw angle difference of [ScanProperties.YawAngle()](Scan-Properties)
+<br>
+
+---
+### PerformRelocalization()
+
+`PerformLocalization()`
+
+#### Description
+erforms localization by capturing only one frame. 
+Note : This can be called _only_ after session is localized
 <br>
 
 ---

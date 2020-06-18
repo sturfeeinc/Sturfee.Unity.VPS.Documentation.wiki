@@ -24,34 +24,35 @@
 
 2. Download `Sturfee-VPS-SDK_v2.0.0a2.unitypackage` provided by Sturfee
 3. In Unity, go to `Assets->Import Package->Custom Package...` and navigate to the file you downloaded in step 2
-4. After the package is imported, go to Sturfee->Configure in the main menu
+4. Open Package Manager window and add `Multiplayer HLAPI` and `XR Legacy Input Helpers` packages
+5. After the package is imported, go to Sturfee->Configure in the main menu
 
    ![alt text](https://s3-us-west-1.amazonaws.com/sturfee-public-share/Documentation/Images/GettingStarted/unity-sdk_sturfee-menu-1.JPG "Sturfee Menu")
    
-5. Paste your access token that was provided by Sturfee and hit "Request Access"
+6. Paste your access token that was provided by Sturfee and hit "Request Access"
 
-   ![alt text](https://s3-us-west-1.amazonaws.com/sturfee-public-share/Documentation/Images/GettingStarted/unity-sdk_request-access-1.JPG "Request Access")
+   ![alt text](https://sturfee-public-share.s3-us-west-1.amazonaws.com/Documentation/Unity+2.0/Paste+token+here.png "Request Access")
    
-6. This should unlock more options in the Sturfee Editor window. Keep this window open for the next section.
+7. This should unlock more options in the Sturfee Editor window. Keep this window open for the next section.
 
-   ![alt text](https://s3-us-west-1.amazonaws.com/sturfee-public-share/Documentation/Images/GettingStarted/unity-sdk_access-success-1.JPG "Access Granted")
+   ![alt text](https://sturfee-public-share.s3-us-west-1.amazonaws.com/Documentation/Unity+2.0/Token+features.png "Access Granted")
    
 
 ## AR Scene Setup
 
-1. Delete the default "Main Camera" from the scene
+1. Delete the default "Main Camera" and "Directional Light" from the scene
 2. In the Sturfee Editor window, click on the "Objects" tab
 
-   ![alt text](https://s3-us-west-1.amazonaws.com/sturfee-public-share/Documentation/Images/GettingStarted/unity-sdk_objects-tab-1.JPG "XR Objects")
+   ![alt text](https://sturfee-public-share.s3-us-west-1.amazonaws.com/Documentation/Unity+2.0/XR+objects.png "XR Objects")
    
 3. If this is your first time, you should see "First time Setup". Go ahead and click that before proceeding further.
 4. Click the "Create XRSession" button and note that a new GameObject was added to the scene
 5. Click the "Create XRCamera" button and note that a new Camera was added to the scene
-6. Click the "Create XRLight" button and note that a new Camera was added to the scene
+6. Click the "Create XRLight" button and note that a new light was added to the scene
 7. Click the "Create WorldAnchor" button and note that a new GameObject was added to the scene 
 8. In the scene, add a 3D object (i.e. Cube, Sphere, etc) as a child to the new WorldAnchor GameObject
 
-   ![alt text](https://s3-us-west-1.amazonaws.com/sturfee-public-share/Documentation/Images/GettingStarted/unity-sdk_scene-setup-1.JPG "Scene Setup")
+   ![alt text](https://sturfee-public-share.s3-us-west-1.amazonaws.com/Documentation/Unity+2.0/WorldAnchor.png "Scene Setup")
    
 9. Click on the WorldAnchor in the hierarchy and find the attached WorldAnchor script in the inspector. Set the GPS coordinates somewhere nearby (you can use an online map to get a valid location and elevation, such as [this](http://www.mapcoordinates.net/en)).
 
@@ -68,7 +69,7 @@
 
 ArCore                     |  ArKit
 :-------------------------:|:-------------------------:
-![](https://sturfee-public-share.s3-us-west-1.amazonaws.com/Documentation/Images/GettingStarted/unity-sdk-arcore-provider.png)  |  ![](https://sturfee-public-share.s3-us-west-1.amazonaws.com/Documentation/Images/GettingStarted/unity-sdk-arkit-provider.png)
+![](https://sturfee-public-share.s3-us-west-1.amazonaws.com/Documentation/Unity+2.0/Arcore+provider+set.png)  |  ![](https://sturfee-public-share.s3-us-west-1.amazonaws.com/Documentation/Unity+2.0/Arkit+provider+set.png)
 
 ### Setting up ArKit
   
