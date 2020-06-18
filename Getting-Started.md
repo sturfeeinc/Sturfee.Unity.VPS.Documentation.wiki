@@ -109,5 +109,5 @@ After you deployed the build onto your device, go outside near the location wher
 ## Next Steps
 
 1. Now that you've set up the SDK, go check out the [Overview](Home) to understand more about how our technology works so you can start building your own Sturfee VPS app.
-2. Also checkout the API reference for XRSession [here](XRSessionManager)
+2. Also checkout the API reference for XRSession [here](XRSession)
 
