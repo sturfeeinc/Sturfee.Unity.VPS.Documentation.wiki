@@ -106,10 +106,7 @@
               </details> 
               <details>
                 <summary> Utils </Summary>
-                    <li> <a href=Converters> Converters </a></li>
-                    <li> <a href=Debugger> Debugger </a></li>
-                    <li> <a href=SessionLoaderScreen> SessionLoaderScreen </a></li>
-                    <li> <a href=ToastManager> ToastManager </a></li>                    
+                    <li> <a href=Converters> Converters </a></li>                   
               </details>              
             </blockQuote>
        </details>
