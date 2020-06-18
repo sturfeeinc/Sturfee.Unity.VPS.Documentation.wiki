@@ -1,15 +1,101 @@
+_class in SturfeeVPS.Core_
 
-An XRSession is a session during which all the XR services offered by Sturfee-VPS-SDK can be performed. 
+## Description
+Current active session and main entry point to this SDK. This session object is the interface between the SDK and your app.	
 
-A session can be initialized by configuring 3 different types of providers(`ImuProvider`, `GpsProvider`, and `VideoProvider`) configured via provider set. Refer [Providers](Customize/Providers/Providers.md) page on how to configure providers.
+## Public Methods
 
-Once session is ready, an event `OnSessionReady` is called after which all XR related API calls are available to call. 
-Some important XR functions to consider :
+Method | Description
+------------ | -------------
+[PerformLocalization](#PerformLocalization) | Performs Localization by capturing multiple frames
+[GetXRCameraOrientation](#GetXRCameraOrientation) | Gets current XR Camera orientation in World coordinate system
+[GetXRCameraLocation](#GetXRCameraLocation) | Gets XR Camera's location in Geo-spatial coordinate system(Lat, Lon, Alt)
+[GetOrientationOffset](#GetOrientationOffset) | Gets offset orientation that can be applied to orientation read from sensor (PoseProvider).The resulting orientation is equivalent to [GetXRCameraOrientation](GetXRCameraOrientation)
+[GetLocationOffset](#GetLocationOffset) | Gets offset position that can be added to local position read from sensor (PoseProvider).The resulting position is equivalent to [GetXRCameraLocation](GetXRCameraLocation), but converted into local space
 
-### PerformLocalization():
-  Aligns physical camera(device camera) with digital camera(unity camera). Since device sensors has errors in GPS and IMU readings, performing localization will correct these errors and overlay digital data correctly on top of actual physical world. This alignment is based on the image(s) captured from the device, so it is important to that we point towards structures(buildings) while making `PerformLocalization` call, or in other words, during Scan.
 
-### DetectSurfaceAtPoint(): 
-  Performs a raycast from the provided input position and returns with a GPS position and a normal vector of the structure where the raycast has hit. This function cannot be performed before the `PerformLocalization()` request is complete. This is because without localization, the device's IMU and GPS sensors will have errors in their accuracy and the raycast will not hit on the structure that you see on your device.
+## Properties
+
+Property Name | Description
+--------------- | ------------
+[PoseProvider](#PoseProvider) | Returns the PoseProvider interface the current XR session is configured with.
+[GpsProvider](#GpsProvider) | Returns the GpsProvider interface the current XR session is configured with.
+[VideoProvider](#VideoProvider) | Returns the VideoProvider interface the current XR session is configured with.
+
+<br><br>
+
+---
+### PerformLocalization()
+
+`PerformLocalization()`
+
+#### Description
+Performs Localization by capturing multiple frames/pictures. After calling this function, SDK will asynchrously capture [ScanProperties.TargetCount()](Scan-Properties) pictures at an yaw angle difference of [ScanProperties.YawAngle()](Scan-Properties)
+<br>
+
+---
+### GetXRCameraOrientation()
+
+`GetXRCameraOrientation()`
+
+#### Description
+Gets current XR Camera orientation in World coordinate system
+
+<br>
+
+---
+### GetXRCameraLocation()
+
+`GetXRCameraLocation()`
+
+#### Description
+Gets XR Camera's location in Geo-spatial coordinate system(Lat, Lon, Alt)
+
+<br>
+
+---
+### GetOrientationOffset()
+
+`GetOrientationOffset()`
+
+#### Description
+Gets offset orientation that can be applied to the orientation read from sensor (PoseProvider).The resulting orientation is equivalent to [GetXRCameraOrientation](#GetXRCameraOrientation)<br>
+
+---
+### GetLocationOffset()
+
+`GetLocationOffset()`
+
+#### Description
+Gets offset position that can be added to local position read from sensor (PoseProvider).The resulting position is equivalent to [GetXRCameraLocation](#GetXRCameraLocation), but converted into local space<br>
+
+---
+
+### VideoProvider
+
+`Videoprovider`
+
+#### Description
+Returns the VideoProvider interface the current XR session is configured with.<br>
+
+---
+### PoseProvider
+
+`PoseProvider`
+
+#### Description
+Returns the PoseProvider interface the current XR session is configured with.
+<br>
+
+---
+### GpsProvider
+
+`GpsProvider`
+
+#### Description
+Returns the GpsProvider interface the current XR session is configured with.<br>
+
+---
+
 
 

@@ -19,5 +19,5 @@ OnSessionFailed | Fires when Sturfee XR Session initialization fails.  | `string
 OnLocalizationSuccessful | Fires after the localization request completes successfully. | `void`
 OnLocalizationLoading | Fires when localization request is made. | `void`
 OnFrameCaptured | Fires after every frame capture during localization. Returns the frame number that was captured | `int`
-OnLocalizationFail  | Fires when Localization request fails | `ErrorType` errorType, `string` error
+OnLocalizationFail  | Fires when Localization request fails | `string` error
 

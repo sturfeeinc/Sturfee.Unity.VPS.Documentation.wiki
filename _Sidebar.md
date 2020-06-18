@@ -71,26 +71,12 @@
             </details>
             <details>
               <summary>Constants</summary>
-                <li><a href = Scan-Properties>  Scan  Properties </a></li>
-                <li><a href = SturfeeLayers> SturfeeLayers </a></li>      
-                <li><a href = SturfeeObjects> SturfeeObjects </a></li>                          
+                <li><a href = Scan-Properties>  Scan  Properties </a></li>                                         
             </details>          
             <details>
               <summary>Subscription</summary>
                 <li><a href = SturfeeSubscriptionManager> SturfeeSubscriptionManager </a></li>
-            </details> 
-            <details>
-              <summary>Utils</summary>
-                 <li><a href = BackgroundCameraRenderer> BackgroundCameraRenderer </a></li>
-                 <li><a href = PositioningUtils> PositioningUtils </a></li>
-                 <li><a href = JsonHelper> JsonHelper </a></li>
-              <blockQuote>
-                <details>
-                  <summary>Extensions</summary>
-                    <li><a href = LocationExtentions> LocationExtentions </a></li>
-                </details>
-              </blockQuote
-            </details>
+            </details>             
           </blockQuote>
        </details>
        <details>
