@@ -10,13 +10,13 @@
 
 ## Unity SDK Setup
 
-1. In Unity, go to `Assets->Import Package->Custom Package...` and navigate to the the SDK package you downloaded earlier
+1. In Unity, go to `Assets->Import Package->Custom Package...` and navigate to the the SDK package you downloaded [here](https://developer.sturfee.com/sdk)
 2. Open Package Manager window and add `Multiplayer HLAPI` and `XR Legacy Input Helpers` packages
 3. After the package is imported, go to Sturfee->Configure in the main menu
 
    ![alt text](https://s3-us-west-1.amazonaws.com/sturfee-public-share/Documentation/Images/GettingStarted/unity-sdk_sturfee-menu-1.JPG "Sturfee Menu")
    
-4. Paste your access token that was provided by Sturfee and hit "Request Access"
+4. Paste your access token and hit "Request Access"
 
    ![alt text](https://sturfee-public-share.s3-us-west-1.amazonaws.com/Documentation/Unity+2.0/Paste+token+here.png "Request Access")
    
