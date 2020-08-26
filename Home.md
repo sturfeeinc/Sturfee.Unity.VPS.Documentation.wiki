@@ -39,8 +39,8 @@ While the Sturfee-VPS SDK can work on older versions of Unity, we are officially
 # Setup 
 We encourage you to go through the [Getting Started](Getting-Started) document.
 
-1. Save Sturfee-VPS-SDK_v2.0.0 (provided upon request) in your local file system.
-2. Keep the token (provided upon request) handy for next step.
+1. Download the latest [SDK](https://developer.sturfee.com/sdk) and save in your local file system.
+2. Generate a [token](https://developer.sturfee.com/sdk) and keep it handy for next step.
 3. Import the package from step 1 into Unity (Double-click the package or drag-drop in Unity)
 4. `Sturfee -> Configure` window and paste the token from step 2 in API key (under Subscription tab) and hit "Request Access"    
 

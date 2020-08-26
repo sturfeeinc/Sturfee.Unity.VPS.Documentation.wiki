@@ -10,30 +10,17 @@
 
 ## Unity SDK Setup
 
-1. If it is the first time you are using this SDK then you can skip this step and start from step 2.
-
-            Before installing the package : 
-         
-            1. Delete folder GoogleARCore
-            2. Delete folder SturfeeVPS
-            3. Delete folder UnityArKitPlugin
-            4. Remove layers `sturfeeBuillding`, `sturfeeTerrain` and `sturfeeBackground` by selecting "Edit Layers" from `Layers` tab located top-right in Unity Editor
-
-            After Installing the package (after step 3 below) If you have a scene outside Assets/SturfeeVPS folder and that scene has `SturfeeXrSession` prefab, then delete that GameObject(don't delete prefab) and add it again from Sturfee/Configure window
-            
-
-2. Download `Sturfee-VPS-SDK_v2.0.0a2.unitypackage` provided by Sturfee
-3. In Unity, go to `Assets->Import Package->Custom Package...` and navigate to the file you downloaded in step 2
-4. Open Package Manager window and add `Multiplayer HLAPI` and `XR Legacy Input Helpers` packages
-5. After the package is imported, go to Sturfee->Configure in the main menu
+1. In Unity, go to `Assets->Import Package->Custom Package...` and navigate to the the SDK package you downloaded earlier
+2. Open Package Manager window and add `Multiplayer HLAPI` and `XR Legacy Input Helpers` packages
+3. After the package is imported, go to Sturfee->Configure in the main menu
 
    ![alt text](https://s3-us-west-1.amazonaws.com/sturfee-public-share/Documentation/Images/GettingStarted/unity-sdk_sturfee-menu-1.JPG "Sturfee Menu")
    
-6. Paste your access token that was provided by Sturfee and hit "Request Access"
+4. Paste your access token that was provided by Sturfee and hit "Request Access"
 
    ![alt text](https://sturfee-public-share.s3-us-west-1.amazonaws.com/Documentation/Unity+2.0/Paste+token+here.png "Request Access")
    
-7. This should unlock more options in the Sturfee Editor window. Keep this window open for the next section.
+5. This should unlock more options in the Sturfee Editor window. Keep this window open for the next section.
 
    ![alt text](https://sturfee-public-share.s3-us-west-1.amazonaws.com/Documentation/Unity+2.0/Token+features.png "Access Granted")
    
@@ -58,8 +45,9 @@
 
    ![alt text](https://s3-us-west-1.amazonaws.com/sturfee-public-share/Documentation/Images/GettingStarted/unity-sdk_map-for-world-anchor-setup-1.JPG "Map for World Anchor")
    
-9. Add LocalizationScanner prefab from Assets/SturfeeVPS/SDK/Localization to your scene. This will take care of all aspects of localization, including the UI, calls to the sturfee VPS server, and event handling.
-10. Finally add SturfeeUIManager prefab from Assets/Sturfee/Resources/UI/SturfeeUI which provides helpful UI functionality outside of localization
+10. Add LocalizationScanner prefab from Assets/SturfeeVPS/SDK/Localization to your scene. This will take care of all aspects of localization, including the UI, calls to the sturfee VPS server, and event handling.
+11. Finally add SturfeeUIManager prefab from Assets/Sturfee/Resources/UI/SturfeeUI which provides helpful UI functionality outside of localization
+12. If EventSystem is not added by default add EventSystem by selecting UI/EventSystem after right-clicking in hierarchy window
 
 
    
@@ -88,7 +76,8 @@ ArCore                     |  ArKit
 1. Go to File->Build Settings and change your platform to Android
 2. Click the "Player Settings" button
 3. Find the "Other Settings" in the Editor window and edit the **Package Name** to your choice
-4. Save and Build the Project
+4. If you are using ArCore configure your project settings based on [this](https://developers.google.com/ar/develop/unity/quickstart-android#configure_project_settings)
+5. Save and Build the Project
 
 ### iOS
 
