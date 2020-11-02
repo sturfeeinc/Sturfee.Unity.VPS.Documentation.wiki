@@ -19,7 +19,7 @@ _If you are migrating from SDK version before v2.0.0 then follow the migration s
 
 ## Migrating from SDK before v2.0.0
 
-_Please note that the steps mentioned is only a guide and  does not guarantee that you won't be seeing any compile or runtime issues. It is highly recommended that you familiarize yourself with this version of SDK on a separate unity project before you start updating your SDK_
+_Please note that the steps mentioned below are only for guidance. It is possible you may still encounter errors even after following all the steps. It is highly recommended that you familiarize yourself with this version of SDK(v2.1.0 or higher) on a separate unity project before you start updating your SDK_
 
 ### Setup
 
@@ -68,7 +68,7 @@ _Please note that the steps mentioned is only a guide and  does not guarantee th
 4. `LocalPositionToGps` is no longer available from XRSession. Use `UnityToGeoLocation` funnction from `Converters` static class under namespace `SturfeeVPS.SDK`. 
 3. `GetLocationCorrection` is no longer available from XRSession. You can use the location from `GetXRCameraLocation` when `OnLocalizationSuccessful` event is called
 6. `GetYawOrientationCorrection` and `GetYawOrientationCorrection` will no longer be available from this version of SDK  
-7. `DetectSurfaceAtPoint` will no longer be available from this version of SDK. Refer to `SurfaceDetectino.cs` for alternatives
+7. `DetectSurfaceAtPoint` will no longer be     available from this version of SDK. Refer to `SurfaceDetectino.cs` for alternatives
 8. `PerformLocalization` should be used only for initial(multi-frame) localization. For relocalization you can call `PerformRelocalization`
 
 
