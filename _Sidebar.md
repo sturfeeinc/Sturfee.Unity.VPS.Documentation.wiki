@@ -3,15 +3,8 @@
 
    * [SDK Overview](Home)
    * [What is Localization](What-is-Localization%3F)
+   * [Migrating from old version of SDK](Migrating)
 </details>
-
-<details>
-   <summary>Quickstart</summary>
-      <blockQuote>
-<li><a href = Getting-Started> Getting Started </a></li>             
-     </blockQuote>
-</details>
-
 <details>
   <summary>API Reference</summary>
     <blockQuote>
