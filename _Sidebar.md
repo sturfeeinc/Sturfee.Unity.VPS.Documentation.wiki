@@ -6,6 +6,10 @@
    * [Migrating from old version of SDK](Migrating)
 </details>
 <details>
+   <summary>Manual</summary>
+   * [Sturfee UI Theme](Sturfee-UI-Theme)
+</details>
+<details>
   <summary>API Reference</summary>
     <blockQuote>
        <details>
