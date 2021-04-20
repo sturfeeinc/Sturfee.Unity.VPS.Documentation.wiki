@@ -1,7 +1,7 @@
 
 # Sturfee UI Theme
 
-Starting SDK 2.2 onwards, SturfeeVPS SDK provide UI theme as part of SDK that enables setting a set of colors following a theme to UI elements and also allows changing the language of UI related text 
+Starting SDK 2.2 onwards, SturfeeVPS SDK provides UI theme as part of SDK that enables setting a set of colors (that follows a theme) to UI elements and also allows changing the language of UI related text 
 
 ## Theme Asset
 
