@@ -7,6 +7,7 @@
 </details>
 <details>
    <summary>Manual</summary>
+
    * [Sturfee UI Theme](Sturfee-UI-Theme)
 </details>
 <details>
