@@ -31,18 +31,18 @@ Sturfee VPS technology only works on the streets! So go outside and experience w
 
 In the current version of VPS, we use the device's GPS sensor to get an initial location and search within 30 meters of this location to perform accurate localization.  
 
-#### Unity: version 2019.3.15f1
+#### Unity: version 2020.3.11f1
 
-While the Sturfee-VPS SDK can work on older versions of Unity, we are officially supporting Unity 2019.3.15f1. This is especially important for integrating with ARkit and ArCore.
+While the Sturfee-VPS SDK can work on older versions of Unity, we are officially supporting Unity 2020.3.11f1. This is especially important for integrating with ARkit and ArCore.
 
     
 # Setup 
 We encourage you to go through the [Getting Started](https://developer.sturfee.com/quick-start) document.
 
-1. Download the latest [SDK](https://developer.sturfee.com/sdk) and save in your local file system.
-2. Generate a [token](https://developer.sturfee.com/sdk) and keep it handy for next step.
-3. Import the package from step 1 into Unity (Double-click the package or drag-drop in Unity)
-4. `Sturfee -> Configure` window and paste the token from step 2 in API key (under Subscription tab) and hit "Request Access"    
+1. Generate a [token](https://developer.sturfee.com/sdk) and keep it handy for next step.
+2. Import the package from git url `https://github.com/sturfeeinc/com.sturfee.vps.sdk.git` using Package Manager
+3. Install SDK package (unitypackage) available inside the package installed from git in step 2
+4. Open `Sturfee -> Configure` window and paste the token from step 1 in API key (under Subscription tab) and hit "Request Access"    
 
 <br><br>
 Furthermore, you can refer to API reference [here](XRSession)
