@@ -5,10 +5,26 @@
    * [What is Localization](What-is-Localization%3F)
    * [Migrating from old version of SDK](Migrating)
 </details>
-<details>
-   <summary>Manual</summary>
-
-   * [Sturfee UI Theme](Sturfee-UI-Theme)
+<details> <summary>Manual</summary> 
+  <blockQuote>
+    <li><sub><a href = Sturfee-UI-Theme> Sturfee UI Theme </a></sub></li>
+    <details> <summary>Examples</summary>
+      <blockQuote>
+      <details> <summary> AR </summary> 
+        <li><sub><a href = XRSessionManager> ARFoundation-XRRig </a></sub></li>
+        <li><sub><a href = XRSessionConfig> ARFoundation </a></sub></li>
+      </details>
+      </blockQuote>
+      <blockQuote>
+      <details> <summary> RemoteAR </summary> 
+        <li><sub><a href = XRSessionManager> Photosphere </a></sub></li>
+        <li><sub><a href = XRSessionConfig> Sample </a></sub></li>
+      </details>
+      </blockQuote>
+      <li><sub><a href = XRSessionManager> Surface Detection </a></sub></li>
+      <li><sub><a href = XRSessionConfig> WorldAnchor </a></sub></li>
+    </details>
+  </blockQuote>
 </details>
 <details>
   <summary>API Reference</summary>
