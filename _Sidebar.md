@@ -11,8 +11,8 @@
       <blockQuote>
       <details> <summary> AR </summary> 
         <blockQuote>
-        <li><sub><a href = XRSessionManager> ARFoundation-XRRig </a></sub></li>
-        <li><sub><a href = XRSessionConfig> ARFoundation </a></sub></li>
+        <li><sub><a href = ARFoundation-XRRig> ARFoundation-XRRig </a></sub></li>
+        <li><sub><a href = ARFoundation> ARFoundation </a></sub></li>
         </blockQuote>
       </details>
       <details> <summary> RemoteAR </summary> 
