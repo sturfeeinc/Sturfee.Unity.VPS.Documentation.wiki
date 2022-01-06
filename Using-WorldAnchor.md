@@ -6,7 +6,8 @@ WorldAnchor objects are just like unity objects but they can also be positioned 
 
 If you know the accurate GeoLocation at which you want to place your WorldAnchor then you can simply fill out the Latitude, Longitude and Altitude field of this object and attach your asset as a child to this WorldAnchor gameobject. 
 
-But if youd don't have exact coordinates for your anchor, you can then use the power of Unity Editor to manually set the location of this anchor in editor. To place an WorldAnchor in scene you would typically go through these steps : 
+In case you don't have exact coordinates for your anchor, you can use the power of Unity Editor to manually set the location of this anchor in editor. To manually adjust the location of a
+ WorldAnchor in scene you would typically go through these steps : 
 
  1. Third-party Map : You can use any third party map application (like Google Maps) to get an initial gps coordinate which can be then used in Unity editor to further determine the accurate location depending on where exactly you want to place this anchor
 
