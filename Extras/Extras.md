@@ -1,0 +1,1 @@
+This section includes all the other necessary features of this SDK that is not directly related to VPS localization

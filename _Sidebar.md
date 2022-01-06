@@ -7,26 +7,35 @@
 </details>
 <details> <summary>Manual</summary> 
   <blockQuote>
-    <li><sub><a href = Sturfee-UI-Theme> Sturfee UI Theme </a></sub></li>
-    <details> <summary>Examples</summary>
+    <details> <summary> <a href= Examples> Examples </a> </summary>
       <blockQuote>
       <details> <summary> AR </summary> 
+        <blockQuote>
         <li><sub><a href = XRSessionManager> ARFoundation-XRRig </a></sub></li>
         <li><sub><a href = XRSessionConfig> ARFoundation </a></sub></li>
+        </blockQuote>
       </details>
-      </blockQuote>
-      <blockQuote>
       <details> <summary> RemoteAR </summary> 
-        <li><sub><a href = XRSessionManager> Photosphere </a></sub></li>
-        <li><sub><a href = XRSessionConfig> Sample </a></sub></li>
-      </details>
+        <blockQuote>
+        <li><sub><a href = Photosphere> Photosphere </a></sub></li>
+        <li><sub><a href = Sample-Example> Sample </a></sub></li              
+        </blockQuote>
+      </details>      
+      <li><sub><a href = SurfaceDetection> Surface Detection </a></sub></li>
+      <li><sub><a href = WorldAnchor-Example> WorldAnchor </a></sub></li>
       </blockQuote>
-      <li><sub><a href = XRSessionManager> Surface Detection </a></sub></li>
-      <li><sub><a href = XRSessionConfig> WorldAnchor </a></sub></li>
+    </details>
+    <details> <summary> <a href="Extras"> Extras </a> </summary>
+      <blockQuote>
+        <li><sub><a href = WorldAnchor-info>WorldAnchor </a></sub></li>          
+        <li><sub><a href = UI-Theme>UI Theme </a></sub></li>          
+        <li><sub><a href = UI-Locale>UI Locale </a></sub></li>          
+        <!-- <li><sub><a href = Sturfee-UI-Theme> Scan Controller </a></sub></li>           -->
+      </blockQuote>
     </details>
   </blockQuote>
 </details>
-<details>
+ <details>
   <summary>API Reference</summary>
     <blockQuote>
        <details>
@@ -110,4 +119,4 @@
             </blockQuote>
        </details>
      </blockQuote>
-</details>
+</details> 

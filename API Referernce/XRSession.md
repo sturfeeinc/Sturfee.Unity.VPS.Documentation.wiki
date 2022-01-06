@@ -8,7 +8,9 @@ Current active session and main entry point to this SDK. This session object is 
 Method | Description
 ------------ | -------------
 [PerformLocalization](#PerformLocalization) | Performs Localization by capturing multiple frames. 
-[PerformRelocalization](#PerformRelocalization) | Performs localization by capturing only one frame. <br> **Note** : This can be called _only_ after session is localized
+[EnableVPS](#EnableVPS) | Begins the process to perform localization to enable VPS on current session
+[CancelVPS](CancelVPS) |  Stops current VPS Localization request, if any
+[DisableVPS](DisableVPS) | Resets any offsets applied using VPS Localization
 [GetXRCameraOrientation](#GetXRCameraOrientation) | Gets XR Camera's current orientation in World coordinate system
 [GetXRCameraLocation](#GetXRCameraLocation) | Gets XR Camera's current location in Geo-spatial coordinate system(Lat, Lon, Alt)
 [GetOrientationOffset](#GetOrientationOffset) | Gets offset orientation that can be applied to orientation read from sensor (PoseProvider).The resulting orientation is equivalent to [GetXRCameraOrientation](GetXRCameraOrientation)
@@ -35,13 +37,30 @@ Performs Localization by capturing multiple frames/pictures. After calling this 
 <br>
 
 ---
-### PerformRelocalization()
+### EnableVPS()
 
-`PerformRelocalization()`
+`EnableVPS()`
 
 #### Description
-Performs localization by capturing only one frame. 
-**Note** : This can be called _only_ after session is localized
+Begins the process to perform localization to enable VPS on current session
+<br>
+
+---
+### CancelVPS()
+
+`CancelVPS()`
+
+#### Description
+ Stops current VPS Localization request, if any.
+<br>
+
+---
+### DisableVPS()
+
+`DisableVPS()`
+
+#### Description
+  Resets any offsets applied using VPS Localization
 <br>
 
 ---
