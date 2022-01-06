@@ -9,5 +9,5 @@ AR | [ARFoundation-XRRig](ARFoundation-XRRig) | Illustrates using of this SDK on
 RemoteAR | [Photosphere](Photosphere) | Simulated outdoor environment scene using pre-captured data that can be played in Unity Editor<br> `pre-captured data` : photosphere image 
 RemoteAR | [Sample](Sample) | Simulated outdoor environment scene using pre-captured data that can be played in Unity Edito <br> `pre-captured data` : 180 captured images, device orientation captured for each captured image
 SurfaceDetection| [SurfaceDetection](SurfaceDetection) | Illustrates `Surface Detection` feature provided by this SDK
-WorladAnchor | [WorladAnchor](WorldAnchor-Example) | Illustrates `WorldAnchor` feature provided by this SDK
+WorladAnchor | [WorladAnchor](WorldAnchor) | Illustrates `WorldAnchor` feature provided by this SDK
 

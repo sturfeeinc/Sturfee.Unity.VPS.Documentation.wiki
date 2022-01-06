@@ -22,7 +22,7 @@
         </blockQuote>
       </details>      
       <li><sub><a href = SurfaceDetection> Surface Detection </a></sub></li>
-      <li><sub><a href = "Examples/WorldAnchor"> WorldAnchor </a></sub></li>
+      <li><sub><a href = "WorldAnchor"> WorldAnchor </a></sub></li>
       </blockQuote>
     </details>
     <details> <summary> <a href="Extras"> Extras </a> </summary>
@@ -110,7 +110,7 @@
               <details>
                 <summary> Extras </Summary>
                     <li> <a href=SurfaceDetection> SurfaceDetection </a></li>
-                    <li> <a href=WorldAnchor> WorldAnchor </a></li>
+                    <li> <a href=WorldAnchor_> WorldAnchor </a></li>
               </details> 
               <details>
                 <summary> Utils </Summary>
