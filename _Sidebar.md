@@ -2,7 +2,7 @@
   <summary>Overview</summary>
 
    * [SDK Overview](Home)
-   * [What is Localization](What-is-Localization%3F)
+   * [What is Localization](What-is-Localization)
    * [Migrating from old version of SDK](Migrating)
 </details>
 <details> <summary>Manual</summary> 
