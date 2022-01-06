@@ -18,16 +18,16 @@
       <details> <summary> RemoteAR </summary> 
         <blockQuote>
         <li><sub><a href = Photosphere> Photosphere </a></sub></li>
-        <li><sub><a href = Sample-Example> Sample </a></sub></li              
+        <li><sub><a href = Sample> Sample </a></sub></li              
         </blockQuote>
       </details>      
       <li><sub><a href = SurfaceDetection> Surface Detection </a></sub></li>
-      <li><sub><a href = WorldAnchor-Example> WorldAnchor </a></sub></li>
+      <li><sub><a href = "Examples/WorldAnchor"> WorldAnchor </a></sub></li>
       </blockQuote>
     </details>
     <details> <summary> <a href="Extras"> Extras </a> </summary>
       <blockQuote>
-        <li><sub><a href = WorldAnchor-info>WorldAnchor </a></sub></li>          
+        <li><sub><a href = "Using WorldAnchor">WorldAnchor </a></sub></li>          
         <li><sub><a href = UI-Theme>UI Theme </a></sub></li>          
         <li><sub><a href = UI-Locale>UI Locale </a></sub></li>          
         <!-- <li><sub><a href = Sturfee-UI-Theme> Scan Controller </a></sub></li>           -->

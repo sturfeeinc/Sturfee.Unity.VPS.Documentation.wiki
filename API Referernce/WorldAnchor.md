@@ -2,7 +2,7 @@ _class in SturfeeVPS.SDK_
 
 ## Description
 
-Monobehaviour attached to `WorldAnchor` gameobject. WorldAnchor objects are just like unity objects but they can also be positioned using geo-spatial coordinates (Latitude, Longitude, Altitude). A `WorldAnchor` can be added by going to Sturfee/Configure window under objects tab or simply by right-clicking in Hierarchy and selecting Create Other --> Sturfee --> WorldAnchor
+Monobehaviour attached to `WorldAnchor` gameobject. WorldAnchor objects are just like unity objects but they can also be positioned using geo-spatial coordinates (Latitude, Longitude, Altitude). A `WorldAnchor` can be added by going to Sturfee/Configure window under objects tab or simply by right-clicking in Hierarchy and selecting SturfeeVPS --> WorldAnchor
 
 ## Public Members
 Member| Description
