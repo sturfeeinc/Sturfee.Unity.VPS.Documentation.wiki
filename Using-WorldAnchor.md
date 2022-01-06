@@ -24,7 +24,7 @@ But if youd don't have exact coordinates for your anchor, you can then use the p
 
       ![Create-WorldAnchor](https://sturfee-public-share.s3.us-west-1.amazonaws.com/Documentation/Images/WorldAnchor/Create-WorldAnchor.png)
 
-      ![SetPositionWhen]https://sturfee-public-share.s3.us-west-1.amazonaws.com/Documentation/Images/WorldAnchor/SetPositionWhen.png)
+      ![SetPositionWhen](https://sturfee-public-share.s3.us-west-1.amazonaws.com/Documentation/Images/WorldAnchor/SetPositionWhen.png)
 
  4. Scene Mode Edit : Hit Play and wait for tiles to load. Once loaded, you will see the WorldAnchor (along with your asset) placed in scene based on the gps coordinates we have set. 
  
