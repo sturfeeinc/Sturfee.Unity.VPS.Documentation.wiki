@@ -1,6 +1,6 @@
 
 
-_Scene in SturfeeVPS/Examples/AR/
+_Scene in SturfeeVPS/Examples/AR/_
 
 This scene represents how XRSession can be initialized using ARFoundation. Notice the ProviderSet in SturfeeXRSession inspector is set to `AR Provider Set`.
 
