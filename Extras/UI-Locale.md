@@ -11,7 +11,7 @@ Sturfee Theme also allows to set a local language for your UI elements by simply
 3. Open the file and edit the `values` part of xml in your language
 4. After you are done editing the file, close the file and select `SturfeeTheme` at Assets/SturfeeVPS/Resources/Config and set `Locale` field to the locale you have set in step 2
 
-![Locale](https://sturfee-public-share.s3.us-west-1.amazonaws.com/Documentation/Images/SturfeeTheme/Locale.png)
+   ![Locale](https://sturfee-public-share.s3.us-west-1.amazonaws.com/Documentation/Images/SturfeeTheme/Locale.png)
 
 ### Using Localized text on UI Elements
 
