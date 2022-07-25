@@ -1,8 +1,10 @@
-_class in Sturfee.DigitalTwin.CMS
+_class in Sturfee.DigitalTwin.CMS_
 
 ## Description
 
 Provides functionalities to download,cache and load CMS assets in a space
+
+**Note**: Please make sure you have initialized services by calling `ServiceManager.Instance.Init()`  before using  any of the below functions
 
 ## Public Methods
 

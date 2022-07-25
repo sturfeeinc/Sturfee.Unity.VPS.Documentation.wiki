@@ -12,6 +12,13 @@ Method | Description
 [TryLogin](#TryLogin) | Tries to login the user based on the login inforation stored in cache
 [LoginAsGuest](#LoginAsGuest) | Logs user as a guest user
 
+## Properties
+Name | Description
+-----|-----
+[SessionId](#SessionId) | Gets current authenticated session Id
+[AuthToken](#AuthToken) | Gets current authentication token
+[CurrentUser](#CurrentUser) | Gets the current logged in user
+
 <br><br>
 
 ---
@@ -40,5 +47,32 @@ Tries to login the user based on the login inforation stored in cache
 
 #### Description
 Logs user as a guest user
+<br>
 
+---
+<br><br>
 
+### SessionId
+
+`SessionId`
+
+#### Description
+Gets current authenticated session Id<br>
+
+---
+### AuthToken
+
+`AuthToken`
+
+#### Description
+Gets current A\authentication token
+<br>
+
+---
+### CurrentUser
+
+`CurrentUser`
+
+#### Description
+Gets the current logged in user
+<br>

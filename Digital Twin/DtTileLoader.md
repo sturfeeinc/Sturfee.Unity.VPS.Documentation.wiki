@@ -1,8 +1,11 @@
-_class in Sturfee.DigitalTwin.Tiles
+_class in Sturfee.DigitalTwin.Tiles_
 
 ## Description
 
 Provides functionalities to download,cache and load Digital Twin tiles for a given location
+
+
+**Note**: Please make sure you have initialized services by calling `ServiceManager.Instance.Init()`  before using  any of the below functions
 
 ## Public Methods
 

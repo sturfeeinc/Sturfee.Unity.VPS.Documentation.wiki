@@ -4,9 +4,8 @@ _class in Sturfee.DigitalTwin.Spaces_
 
 Spaces are the backbone of this SDK. Using this script you can create,publish,delete or find a space. Within a space you can load your AR and VR session. Additionally, you can also use the networking features within this sdk to host and/or join spaces
 
-<span style="color:red">
-Note: Please make sure you have initialized services by calling `ServiceManager.Instance.Init()`  before using  any of the below functions
-</span>
+**Note**: Please make sure you have initialized services by calling `ServiceManager.Instance.Init()`  before using  any of the below functions
+
 <br><br>
 
 ## Public Methods
